@@ -182,7 +182,7 @@ The frontend uses `vercel.json` to rewrite all routes to `index.html` for SPA ro
 | Branch    | Member        | Responsibility                                                                                            |
 | --------- | ------------- | --------------------------------------------------------------------------------------------------------- |
 | `main`    | —             | Stable production-ready code. All branches merge here via Pull Request.                                   |
-| `ujjwal`  | Ujjwal (Lead) | Home page, server setup, DB connection, backend API routes, dashboard integration, AI plan, explore page  |
+| `ujjwal`  | Ujjwal        | Home page, server setup, DB connection, backend API routes, dashboard integration, AI plan, explore page  |
 | `anjali`  | Anjali        | Agent dashboard frontend (bookings, listings, analytics, team, calendar)                                  |
 | `aakriti` | Aakriti       | Traveller dashboard frontend (bookings, trip progress, reviews, messages)                                 |
 | `puskar`  | Puskar        | Auth system (login/register/OTP/Google OAuth), Verification page, Advertisement page, backend auth routes |
